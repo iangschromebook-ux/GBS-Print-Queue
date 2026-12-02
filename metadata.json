@@ -1,0 +1,6 @@
+{
+  "name": "BambuLab Fleet Queue",
+  "description": "Student 3D print upload portal with automatic Bambu Studio material, color, and print time analysis, efficiency-optimized scheduling across 6 Bambu A1 and 2 Bambu H2C printers, and a locked teacher download backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
